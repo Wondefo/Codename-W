@@ -1,0 +1,9 @@
+# 运行产物
+runs/
+__pycache__/
+*.pyc
+
+# 密钥绝不入库
+.env
+engine/.env
+*.key
